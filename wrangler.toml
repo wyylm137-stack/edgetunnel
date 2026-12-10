@@ -1,4 +1,5 @@
 name = "edgetunnel"
+main = "_worker.js"
 compatibility_date = "2025-11-04"
 keep_vars = true
 
@@ -19,6 +20,3 @@ persist = true
 enabled = false
 head_sampling_rate = 1
 persist = true
-
-[observability.issue_detection]
-enabled = true
