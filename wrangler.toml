@@ -7,8 +7,11 @@ keep_vars = true
 binding = "KV"            # KV绑定名默认不可修改
 id = "fcbd96bb8d7f41bdbf7d6483c8d3b6a3"    # KV数据库id
 
+# ...
 [observability]
 enabled = true
+head_sampling_rate = 1
+redact_query_string = false
 
 [observability.logs]
 enabled = true
@@ -20,3 +23,7 @@ persist = true
 enabled = false
 head_sampling_rate = 1
 persist = true
+
+[observability.issue_detection]
+enabled = true
+# ...
