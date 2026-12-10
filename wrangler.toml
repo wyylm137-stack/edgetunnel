@@ -1,12 +1,14 @@
 name = "edgetunnel"
-main = "_worker.js"
 compatibility_date = "2025-11-04"
 keep_vars = true
 
 [[kv_namespaces]]
-binding = "KV"			#KV绑定名默认不可修改
-id = "fcbd96bb8d7f41bdbf7d6483c8d3b6a3"				#KV数据库id
-# ...
+binding = "KV"            # KV绑定名默认不可修改
+id = "fcbd96bb8d7f41bdbf7d6483c8d3b6a3"    # KV数据库id
+
+[observability]
+enabled = true
+
 [observability.logs]
 enabled = true
 head_sampling_rate = 1
@@ -20,4 +22,3 @@ persist = true
 
 [observability.issue_detection]
 enabled = true
-# ...
